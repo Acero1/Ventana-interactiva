@@ -1,0 +1,8 @@
+# VentanaInteractiva.unity (placeholder)
+Esta escena debe contener:
+- Canvas con Scale with Screen Size (1920x1080)
+- Título (TextMeshPro)
+- Tres botones centrales
+- Cuatro iconos (Image)
+- Tres botones de enlaces en el costado
+- Empty GameObject con scripts AbrirEnlace.cs y BotonesAcciones.cs
